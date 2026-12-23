@@ -20,20 +20,7 @@ The goal is to strengthen my practical understanding of DevOps concepts through 
 
 Topics will be added as I progress through the challenge.
 
-📂 Repository Structure
 
-100-Days-of-DevOps/
-│
-├── README.md
-├── Day-01/
-│   ├── README.md
-│   └── screenshots/
-│
-├── Day-02/
-│   ├── README.md
-│   └── screenshots/
-│
-└── ...
  My Approach
 
 * Complete each daily challenge.
@@ -41,7 +28,5 @@ Topics will be added as I progress through the challenge.
 * Include relevant screenshots and outputs.
 * Record key learnings from each task.
 * Track progress throughout the 100 days.
-
-⸻
 
 Learning by doing. One day at a time.
