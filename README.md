@@ -1,28 +1,47 @@
 # 100-DAYS-OF-DEVOPS
-Documenting my hands-on journey through 100 Days of DevOps, including daily challenges, practical implementations and key learnings.
 100 Days of DevOps 
 
-Documenting my journey through KodeKloud’s 100 Days of DevOps Challenge with hands-on tasks, practical implementations and key learnings.
+A hands-on learning journey through KodeKloud’s 100 Days of DevOps Challenge, focused on building practical DevOps skills through daily tasks and implementations.
 
-Technologies & Concepts
+-->About This Challenge
+
+This repository documents my progress throughout the 100-day challenge. Each day includes the task objective, commands used, implementation steps, and key learnings.
+
+The goal is to strengthen my practical understanding of DevOps concepts through consistent hands-on practice.
+
+--->Areas of Learning
 
 * Linux & Shell Scripting
-* Git
-* Docker
-* Kubernetes
-* CI/CD
-* Cloud & DevOps
+* Git & Version Control
+* Docker & Containerization
+* Kubernetes & Container Orchestration
+* CI/CD Concepts
+* Cloud & DevOps Practices
 
- Repository Structure
+Topics will be added as I progress through the challenge.
+
+📂 Repository Structure
 
 100-Days-of-DevOps/
+│
 ├── README.md
 ├── Day-01/
 │   ├── README.md
 │   └── screenshots/
+│
 ├── Day-02/
 │   ├── README.md
 │   └── screenshots/
+│
 └── ...
+ My Approach
 
-Learning by doing, one day at a time.
+* Complete each daily challenge.
+* Document the implementation and commands.
+* Include relevant screenshots and outputs.
+* Record key learnings from each task.
+* Track progress throughout the 100 days.
+
+⸻
+
+Learning by doing. One day at a time.
